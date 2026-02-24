@@ -44,39 +44,6 @@ python monitor.py
 
 ---
 
-## Deploy to Railway (recommended)
-
-Railway auto-detects the `Dockerfile`, deploys it, and gives you a public HTTPS URL.
-
-```bash
-# 1. Install the Railway CLI
-npm install -g @railway/cli
-
-# 2. Login and create a new project
-railway login
-railway init
-
-# 3. Deploy
-railway up
-```
-
-Railway will print a URL like `https://openai-status-monitor-production.up.railway.app`.
-That is the hosted link to share.
-
----
-
-## Deploy to Render (alternative)
-
-1. Push this folder to a GitHub repo
-2. Go to [render.com](https://render.com) → New → **Web Service**
-3. Connect the repo, select **Docker** as the environment
-4. Set the port to `8000`
-5. Click **Deploy**
-
-Render provides a public `https://<service>.onrender.com` URL.
-
----
-
 ## Deploy with Docker (any VPS)
 
 ```bash
